@@ -1,3 +1,9 @@
+zorin-desktop-themes (5.2.4) noble; urgency=medium
+
+  * Fixed window button styling in Chromium-based browsers
+
+ -- Artyom Zorin <azorin@zoringroup.com>  Fri, 04 Dec 2026 20:24:50 +0000
+
 zorin-desktop-themes (5.2.3) noble; urgency=medium
 
   * Updated shadows and popup borders in GNOME Shell themes

@@ -2745,6 +2745,8 @@ window.background.chromium headerbar.titlebar button.titlebutton, window.backgro
 
 window.background.chromium headerbar.titlebar button.titlebutton:backdrop { color: #8d756c; }
 
+window.background.chromium headerbar.titlebar windowcontrols > button.titlebutton > image { background: none; box-shadow: none; animation: none; }
+
 window.background.chromium button { border-style: solid; border-width: 1px; border-color: alpha(@headerbar_border_color,0.075); }
 
 window.background.chromium button:backdrop { border-color: alpha(@headerbar_backdrop_border_color,0.075); }
